@@ -1,0 +1,224 @@
+@media (max-width: 1400px) {
+  .info p {
+    line-height: 45px;
+    padding: 45px 40px 25px 40px;
+    text-align: center;
+    font-size: 26px;
+ }
+ .hero-sec h1{
+  font-size: 50px;
+ }
+}
+@media (max-width:1200px) {
+  .arrow {
+    position: absolute;
+    left: 80px;
+    bottom: 40px;
+}
+.learn-more{
+  padding: 0px;
+}
+.learn-more div{
+  font-size: 15px;
+}
+.learn-more .btn1{
+  padding: 15px 20px 15px 20px;
+}
+.learn-more button{
+  padding: 15px 20px 15px 20px;
+}
+.final-part ul {
+  font-size: 14px;}
+
+@media (max-width:1199px) {
+  .prev {
+  position: relative;
+  top: 345px;
+} 
+}
+}
+@media (max-width:991px) {
+    
+      .hero-sec h1{
+    font-size: 50px;
+   }
+   .arrow{
+    display: none;
+   }
+   .prev {
+    position: relative;
+    top: 400px;
+  }
+  .slide-image h6 {
+    font-size: 30px;
+    font-weight: bold;
+    margin-left: 15px;
+  }
+  .slide-image p {
+    font-size: 15px;
+    margin-left: 15px;
+  }
+  .box strong{
+    font-size: 12px;
+  }
+  .final-part ul {
+    font-size: 10px;}
+}
+@media (max-width: 768px) { 
+.hero-sec h1{
+  font-size: 50px;
+ }
+.info {
+  margin-top: 30px;
+}
+.info p{
+  line-height: 34px;
+    font-size: 20px;
+}
+.subscribe {
+margin-top: 0px;
+}
+.final-part p{
+  font-size: 10px;
+}
+
+}
+@media (max-width:767px) {
+  .prev {
+    position: relative;
+    top: 442px;
+  } 
+}
+@media (max-width:490px) {
+  .prev {
+    position: relative;
+    top: 472px;
+}
+}
+
+@media (max-width: 480px) { 
+  .hero-sec .text p {
+    font-size: 15px;
+    margin-top: 40px;
+}
+.hero-sec h1{
+  font-size: 35px;
+ }
+.info {
+  margin-top: 30px;
+}
+.info p{
+  line-height: 34px;
+    font-size: 20px;
+}
+.about-us button {
+  padding: 15px 30px 15px 30px;
+}
+.about-us .btn1 {
+  padding: 15px 30px 15px 30px;
+}
+.working p{
+  font-size: 10px;
+}
+.review p{
+  font-size: 14px;
+}
+.slide-image h6 {
+  font-size: 30px;
+  font-weight: bold;
+  margin-left: 15px;
+}
+.slide-image p {
+  font-size: 15px;
+  margin-left: 15px;
+}
+.review p{
+  font-size: 14px;
+  padding-top: 25px;
+}
+.learn-more{
+  padding: 0px;
+}
+.learn-more div{
+  font-size: 10px;
+}
+.learn-more .btn1{
+  padding: 15px 20px 15px 20px;
+}
+.learn-more button{
+  padding: 15px 20px 15px 20px;
+}
+.prev {
+  position: relative;
+  top: 340px;
+}
+}
+@media (max-width:380px) {
+  .prev {
+    position: relative;
+    top: 385px;
+  }
+}
+/* 320 screen size */
+@media (max-width:320px) {
+  .hero-sec .text p {
+    font-size: 15px;
+    background-color: #b3a2a2;
+    border-radius: 50px;
+    width: 290px;
+    text-align: center;
+    padding: 7px;
+    margin-top: 40px;
+}
+.hero-sec h1{
+  font-size: 28px;
+ }
+ .hero-sec button {
+  background-image: linear-gradient(to left, #00796D, #38C682);
+  color: white;
+  padding: 10px 10px 10px 10px;
+  margin: 10px 20px 0px 0px;
+}
+.info {
+  margin-top: 30px;
+}
+.info p{
+  line-height: 34px;
+    font-size: 16px;
+}
+.about-us button {
+  padding: 15px 20px 15px 20px;
+}
+.about-us .btn1 {
+  padding: 15px 20px 15px 20px;
+}
+.slide-image h6 {
+  font-size: 30px;
+  font-weight: bold;
+  margin-left: 15px;
+}
+.slide-image p {
+  font-size: 15px;
+  margin-left: 15px;
+}
+.review p{
+  font-size: 14px;
+  padding-top: 25px;
+}
+.learn-more{
+  padding: 0px;
+}
+.learn-more div{
+  font-size: 10px;
+}
+.learn-more .btn1{
+  padding: 15px 20px 15px 20px;
+}
+.learn-more button{
+  padding: 15px 20px 15px 20px;
+}
+.prev {
+  position: relative;
+  top: 408px;
+}
+}
